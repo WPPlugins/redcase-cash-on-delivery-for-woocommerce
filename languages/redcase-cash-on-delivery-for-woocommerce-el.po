@@ -1,0 +1,136 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Redcase Cash on Delivery for WooCommerce 1.1.0\n"
+"PO-Revision-Date: 2026-11-27 12:00+0200\n"
+"Last-Translator: Redcase Software\n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: redcase-cash-on-delivery-for-woocommerce\n"
+
+#. Description of the plugin
+msgid "Rules for WooCommerce's built-in cash on delivery: an extra fee, a maximum cart value, and blocks by shipping zone, country or state, postcode and shipping method. Works with the classic and the block checkout."
+msgstr "Κανόνες για την ενσωματωμένη αντικαταβολή του WooCommerce: πρόσθετη χρέωση, μέγιστη αξία καλαθιού και αποκλεισμοί ανά ζώνη αποστολής, χώρα ή περιφέρεια, ταχυδρομικό κώδικα και τρόπο αποστολής. Λειτουργεί στο κλασικό checkout και στο checkout με blocks."
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Cash on delivery fee"
+msgstr "Χρέωση αντικαταβολής"
+
+#, php-format
+msgid "Redcase Cash on Delivery: these postcode lines are ignored: %s"
+msgstr "Redcase Αντικαταβολή: αυτές οι γραμμές ταχυδρομικών κωδικών αγνοούνται: %s"
+
+msgid "One matching rule is enough to hide cash on delivery. The shipping methods allowed above still apply."
+msgstr "Αρκεί ένας κανόνας για να μην προσφέρεται η αντικαταβολή. Ισχύουν επίσης οι επιτρεπόμενοι τρόποι αποστολής πιο πάνω."
+
+msgid "Extra fee"
+msgstr "Πρόσθετη χρέωση"
+
+msgid "A fixed amount, shown as its own line when cash on delivery is chosen. Empty or 0: no fee. When taxed, the amount is before tax."
+msgstr "Σταθερό ποσό, ως ξεχωριστή γραμμή όταν επιλεγεί η αντικαταβολή. Κενό ή 0: χωρίς χρέωση. Όταν φορολογείται, το ποσό είναι πριν από τον φόρο."
+
+msgid "Fee label"
+msgstr "Ετικέτα χρέωσης"
+
+msgid "Fee tax"
+msgstr "Φόρος χρέωσης"
+
+msgid "Maximum cart value"
+msgstr "Μέγιστη αξία καλαθιού"
+
+msgid "Products after coupons, including tax, without shipping and fees. A cart equal to the limit is allowed. Empty: no limit."
+msgstr "Αξία προϊόντων μετά τα κουπόνια, με ΦΠΑ, χωρίς μεταφορικά και χρεώσεις. Ίση με το όριο επιτρέπεται. Κενό: χωρίς όριο."
+
+msgid "Disable for shipping zones"
+msgstr "Αποκλεισμός σε ζώνες αποστολής"
+
+msgid "Disable for countries and states"
+msgstr "Αποκλεισμός σε χώρες και περιφέρειες"
+
+msgid "Based on the shipping address."
+msgstr "Με βάση τη διεύθυνση αποστολής."
+
+msgid "Disable for postcodes"
+msgstr "Αποκλεισμός σε ταχυδρομικούς κώδικες"
+
+msgid "One line per country: the country code, a colon, then codes or ranges (from...to) separated by commas. Spaces and letter case are ignored."
+msgstr "Μία γραμμή ανά χώρα: κωδικός χώρας, άνω τελεία, κωδικοί ή διαστήματα (από...έως) χωρισμένα με κόμμα. Τα κενά και τα πεζά/κεφαλαία δεν μετρούν."
+
+msgid "Disable for shipping methods"
+msgstr "Αποκλεισμός σε τρόπους αποστολής"
+
+msgid "If any package ships with one of these methods, cash on delivery is not offered."
+msgstr "Αν έστω ένα δέμα στέλνεται με αυτόν τον τρόπο, η αντικαταβολή δεν προσφέρεται."
+
+msgid "Not taxable"
+msgstr "Χωρίς φόρο"
+
+msgid "Standard rate"
+msgstr "Βασικός συντελεστής"
+
+msgid "Rest of the world"
+msgstr "Υπόλοιπος κόσμος"
+
+msgid "Redcase Cash on Delivery"
+msgstr "Redcase Αντικαταβολή"
+
+msgctxt "no shipping zone, country or state selected"
+msgid "None"
+msgstr "Καμία"
+
+msgctxt "no shipping method selected"
+msgid "None"
+msgstr "Κανένας"
+
+msgid "Redcase Cash on Delivery: the settings were loaded from the backup file."
+msgstr "Redcase Αντικαταβολή: οι ρυθμίσεις φορτώθηκαν από το αρχείο αντιγράφου."
+
+msgid "The backup comes from another shop, so shipping zones, shipping methods and the fees per shipping method were not loaded. Set them here."
+msgstr "Το αντίγραφο προέρχεται από άλλο κατάστημα, γι' αυτό δεν φορτώθηκαν οι ζώνες αποστολής, οι τρόποι αποστολής και οι χρεώσεις ανά τρόπο αποστολής. Ορίστε τα εδώ."
+
+msgid "You are not allowed to download these settings."
+msgstr "Δεν έχετε δικαίωμα να κατεβάσετε αυτές τις ρυθμίσεις."
+
+msgid "Redcase Cash on Delivery: the backup file could not be read. Nothing was changed."
+msgstr "Redcase Αντικαταβολή: το αρχείο αντιγράφου δεν μπόρεσε να διαβαστεί. Δεν άλλαξε τίποτα."
+
+msgid "Redcase Cash on Delivery: this file is not a settings backup of this plugin. Nothing was changed."
+msgstr "Redcase Αντικαταβολή: το αρχείο δεν είναι αντίγραφο ρυθμίσεων αυτού του plugin. Δεν άλλαξε τίποτα."
+
+msgid "Local pickup"
+msgstr "Παραλαβή από το κατάστημα"
+
+msgid "Disable cash on delivery for local pickup"
+msgstr "Χωρίς αντικαταβολή στην παραλαβή από το κατάστημα"
+
+msgid "Every local pickup: the shipping method of the zones and the pickup locations of the Checkout block."
+msgstr "Κάθε παραλαβή από το κατάστημα: ο τρόπος αποστολής των ζωνών και τα σημεία παραλαβής του checkout με blocks."
+
+msgid "Fee per shipping method"
+msgstr "Χρέωση ανά τρόπο αποστολής"
+
+msgid "Leave a field empty to charge the extra fee above. 0 means no fee for that method. When an order ships in several packages, the highest fee applies."
+msgstr "Αφήστε ένα πεδίο κενό για να ισχύει η πρόσθετη χρέωση πιο πάνω. Το 0 σημαίνει καμία χρέωση για αυτόν τον τρόπο. Όταν μια παραγγελία φεύγει σε περισσότερα δέματα, ισχύει η μεγαλύτερη χρέωση."
+
+msgid "For a local pickup that has no fee of its own above, such as the pickup locations of the Checkout block."
+msgstr "Για παραλαβή από το κατάστημα που δεν έχει δική της χρέωση πιο πάνω, όπως τα σημεία παραλαβής του checkout με blocks."
+
+msgid "Settings backup"
+msgstr "Αντίγραφο ρυθμίσεων"
+
+msgid "Download the saved settings of this plugin as a JSON file, to keep them or to load them into another shop."
+msgstr "Κατεβάστε τις αποθηκευμένες ρυθμίσεις του plugin σε αρχείο JSON, για να τις κρατήσετε ή να τις φορτώσετε σε άλλο κατάστημα."
+
+msgid "Download settings"
+msgstr "Λήψη ρυθμίσεων"
+
+msgid "Load a backup"
+msgstr "Φόρτωση αντιγράφου"
+
+msgid "Choose a JSON file and save. It replaces the settings of this plugin. From another shop, shipping zones, shipping methods and the fees per shipping method are left out, because their IDs differ from shop to shop."
+msgstr "Επιλέξτε ένα αρχείο JSON και αποθηκεύστε. Αντικαθιστά τις ρυθμίσεις του plugin. Από άλλο κατάστημα δεν φορτώνονται οι ζώνες αποστολής, οι τρόποι αποστολής και οι χρεώσεις ανά τρόπο αποστολής, γιατί τα ID τους διαφέρουν από κατάστημα σε κατάστημα."
